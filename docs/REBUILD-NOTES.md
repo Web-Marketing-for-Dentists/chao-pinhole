@@ -208,23 +208,25 @@ the `.bas-*` rules, section 11 of `site.css`). Five are the hero, the
 
 | Slider | Before (left) | After (right) |
 | --- | --- | --- |
-| Hero — "14 Years Later" | `ba-sharon-hero-before.webp` | `ba-sharon-hero-after.webp` |
+| Hero — "14 Years Later" | `hero-sharon-before.webp` | `hero-sharon-after.webp` |
 | 3-Year Case | `ba-eliza-before.webp` | `ba-eliza-after.webp` |
 | 10-Year Case | `ba-rocio-before.webp` | `ba-rocio-after.webp` |
 | 6-Year Case | `ba-rodney-before.webp` | `ba-rodney-after.webp` |
 | Symptoms | `ba-czarina-before.webp` | `ba-czarina-after.webp` |
 | Gallery ×5 | `gallery-<name>-before.webp` | `gallery-<name>-after.webp` |
 
-**The hero Sharon pair was displayed reversed, and is now `ba-sharon-hero-*`.**
-The WordPress filenames were correct: the "before" file shows long teeth with
-exposed yellow roots (recession), the "after" file shows full gum coverage. The
-original markup wired them crossed, and a rename on 28 Oct 2026 matched the
-filenames to that crossed markup, so the hero showed the result as "Before".
-Fixed 29 Oct 2026, under new filenames on purpose: `/assets/*` is cached
-`immutable` for a year, so swapping contents under the old names would have
-kept the reversed pair on screen for anyone who had already visited.
-Rule of thumb when checking a pair: the **before** photo shows longer teeth and
-exposed root surfaces at the gum line.
+**The hero Sharon pair: confirmed orientation, `hero-sharon-*`.**
+The WordPress site shows its "after" file as Before, and that was confirmed as
+correct on review (1 Nov 2026). `hero-sharon-before.webp` is that photo;
+`hero-sharon-after.webp` (lower teeth long, with yellowed surfaces) is the
+14-year result. Do not re-judge the orientation from the photos: a reading
+on 29 Oct concluded the opposite and shipped the pair reversed.
+
+Why the names keep changing: `/assets/*` is cached `immutable` for a year, so
+swapping two files' contents under the same names leaves returning visitors
+on the old pairing. That is what produced a false "reversed" report on 29 Oct
+(a browser still held the pre-rename `ba-sharon-*` files). **Never reuse an
+image filename for different content** — give the new content a new name.
 
 Markup is one empty div per slider; `site.js` builds the inside:
 
