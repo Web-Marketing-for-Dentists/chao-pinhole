@@ -1229,7 +1229,7 @@ button { font: inherit; color: inherit; }
   inset: auto 0 0 0;
   z-index: 90;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1px;
   background: rgba(255, 255, 255, .2);
   box-shadow: 0 -4px 18px rgba(0, 0, 0, .25);
