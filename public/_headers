@@ -35,3 +35,6 @@
 
 /thank-you
   Cache-Control: public, max-age=0, must-revalidate
+
+/gum-recession
+  Cache-Control: public, max-age=0, must-revalidate
